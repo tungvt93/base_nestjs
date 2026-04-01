@@ -1,0 +1,7 @@
+export class MeOutput {
+  constructor(
+    public readonly id: string,
+    public readonly email: string,
+    public readonly isActive: boolean,
+  ) {}
+}
